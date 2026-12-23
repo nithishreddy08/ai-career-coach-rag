@@ -1,0 +1,24 @@
+# Secrets - never commit
+.env
+.streamlit/secrets.toml
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Vector database (rebuilt at runtime)
+career_coach_chroma_db/
+chroma_db/
+*.sqlite3
+
+# Logs & misc
+*.log
+.DS_Store
+Thumbs.db
