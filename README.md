@@ -8,7 +8,9 @@ Built with **LangChain · Groq (GPT-OSS 20B) · HuggingFace Embeddings · Chroma
 
 ## 🚀 Live Demo
 
-> Deploy link: `(add your Streamlit Community Cloud URL here)`
+**👉 [ai-career-coach-rag.streamlit.app](https://ai-career-coach-rag-dj7slh62zwcimk2bxwkn4f.streamlit.app)**
+
+Hosted on Streamlit Community Cloud · GitHub: [nithishreddy08/ai-career-coach-rag](https://github.com/nithishreddy08/ai-career-coach-rag)
 
 ---
 
